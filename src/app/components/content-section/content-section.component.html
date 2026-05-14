@@ -1,0 +1,81 @@
+<section id="about" class="about-section">
+  <div class="about-inner">
+    <div class="about-header">
+      <div>
+        <p class="about-pretitle">{{ language === 'en' ? 'About India-WRIS' : 'India-WRIS के बारे में' }}</p>
+        <h2>{{ language === 'en' ? 'India Water Resources Information System' : 'भारत जल संसाधन सूचना प्रणाली' }}</h2>
+        <p class="about-subtitle">
+          {{ language === 'en' ? 'A modern platform for national water intelligence.' : 'राष्ट्रीय जल बुद्धिमत्ता के लिए एक आधुनिक मंच।' }}
+        </p>
+      </div>
+      <div class="about-stat-pill">
+        <div>
+          <span>28</span>
+          <small>{{ language === 'en' ? 'States & UTs Covered' : 'राज्य व केंद्रशासित प्रदेश कवर' }}</small>
+        </div>
+        <div>
+          <span>50K+</span>
+          <small>{{ language === 'en' ? 'Water Data Points' : 'जल डेटा पॉइंट' }}</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-copy">
+        <p *ngIf="language === 'en'">India- Water Resource Information System (WRIS) was created by the MoWR, RD&GR (now MoJS), vide notification of March 28th, 2018, to be a repository of nation-wide water resources data, providing a ‘Single Window’ source of updated data on water resources & allied themes as a part of the National Hydrology Project. India- WRIS acts as a data dissemination platform for hosting static, dynamic, and semi-dynamic water resources spatial and non-spatial data under 130 GIS layers for the entire country through various modules tailored to meet users’ requirements. This platform is based on standardized National GIS framework for all water resources data and information which enables stakeholders to easily access, analyse, manage, and share relevant data. This will help in assessment, monitoring, planning, and development of water resources for Integrated Water Resources Management (IWRM) by utilizing advanced technologies like Geographic Information System (GIS) and Remote Sensing.</p>
+        <p *ngIf="language === 'en'">An introductory overview of India- WRIS portal can be seen by clicking on the link provided <a href="#">Click Here</a>.</p>
+
+        <p *ngIf="language === 'hi'">India-WRIS को जल शक्ति मंत्रालय (अब जल शक्ति मंत्रालय) द्वारा 28 मार्च 2018 को राष्ट्रव्यापी जल संसाधन डेटा का एक भंडार बनाने के लिए विकसित किया गया था। यह राष्ट्रीय हाइड्रोलॉजी परियोजना के हिस्से के रूप में जल संसाधनों और संबंधित विषयों पर अद्यतन डेटा का एक सिंगल विंडो स्रोत प्रदान करता है। India-WRIS 130 GIS परतों के अंतर्गत पूरे देश में स्थैतिक, गतिशील और अर्ध-गतिशील जल संसाधन स्थानिक और गैर-स्थानिक डेटा होस्ट करने के लिए एक डेटा प्रसारण मंच के रूप में कार्य करता है। यह प्लेटफ़ॉर्म सभी जल संसाधन डेटा और जानकारी के लिए मानकीकृत राष्ट्रीय GIS ढांचे पर आधारित है, जो हितधारकों को संबंधित डेटा तक आसानी से पहुंचने, विश्लेषण करने, प्रबंधित करने और साझा करने में सक्षम बनाता है। इससे IWRM (Integrated Water Resources Management) के लिए जल संसाधनों का आकलन, निगरानी, योजना और विकास करना आसान होगा।</p>
+      </div>
+
+      <div class="about-visual">
+        <div class="about-visual-frame"></div>
+        <img [src]="waterImage" alt="Clean water" />
+        <div class="about-visual-card">
+          <div class="about-card-icon">💧</div>
+          <div>
+            <strong>{{ language === 'en' ? 'Real-time Data Access' : 'रीयल-टाइम डेटा एक्सेस' }}</strong>
+            <span class="hero-media-card-small">{{ language === 'en' ? 'Accurate water insights from the field.' : 'क्षेत्र से सटीक जल अंतर्दृष्टि।' }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature-grid">
+      <div *ngFor="let feature of features" class="feature-card">
+        <div class="feature-icon">{{ feature.icon }}</div>
+        <h3>{{ language === 'en' ? feature.titleEn : feature.titleHi }}</h3>
+        <p>{{ language === 'en' ? feature.descriptionEn : feature.descriptionHi }}</p>
+      </div>
+    </div>
+
+    <section class="wims-section">
+      <div class="wims-panel">
+        <div class="wims-copy">
+          <p class="wims-pretitle">{{ language === 'en' ? 'What is WIMS' : 'WIMS क्या है' }}</p>
+          <h3>{{ language === 'en' ? 'About WIMS' : 'WIMS के बारे में' }}</h3>
+          <p>{{ language === 'en' ? wimsSection.descriptionEn : wimsSection.descriptionHi }}</p>
+          <a [href]="wimsSection.linkHref" class="wims-button">{{ language === 'en' ? 'Explore' : 'खोजें' }}</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="important-links-section">
+      <div class="important-links-header">
+        <div class="important-links-icon">🔗</div>
+        <div>
+          <p class="important-links-pretitle">{{ language === 'en' ? 'Important' : 'महत्वपूर्ण' }}</p>
+          <h3>{{ language === 'en' ? 'Links' : 'लिंक' }}</h3>
+        </div>
+      </div>
+      <div class="important-links-grid">
+        <a *ngFor="let link of importantLinks" [href]="link.href" class="important-link-card">
+          <div class="important-link-icon">{{ link.icon }}</div>
+          <div>
+            <strong>{{ language === 'en' ? link.titleEn : link.titleHi }}</strong>
+          </div>
+        </a>
+      </div>
+    </section>
+  </div>
+</section>

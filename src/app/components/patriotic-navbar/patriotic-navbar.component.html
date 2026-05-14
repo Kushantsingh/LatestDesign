@@ -1,0 +1,59 @@
+<div class="navbar-shell">
+  <div class="top-banner" [class.hidden]="scrolled">
+    <div class="top-banner-inner">
+      <div class="logo-group logo-group-left">
+        <div *ngFor="let logo of leftLogos" class="logo-pill" [ngClass]="logo.class">
+          {{ logo.text }}
+        </div>
+      </div>
+      <div class="government-text">
+        <span *ngIf="language === 'en'">Government of India</span>
+        <span *ngIf="language === 'hi'">भारत सरकार</span>
+      </div>
+      <div class="logo-group logo-group-right">
+        <div *ngFor="let logo of rightLogos" class="logo-pill" [ngClass]="logo.class">
+          {{ logo.text }}
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <header class="main-nav" [class.scrolled]="scrolled">
+    <div class="nav-inner">
+      <div class="brand-block">
+        <div class="brand-logo">WRIS</div>
+        <div class="brand-copy">
+          <strong>India WRIS</strong>
+          <span *ngIf="language === 'en'">Water Resources Information System</span>
+          <span *ngIf="language === 'hi'">जल संसाधन सूचना प्रणाली</span>
+        </div>
+      </div>
+
+      <nav class="nav-links">
+        <a *ngFor="let item of navItems" class="nav-link" [href]="item.href">
+          {{ language === 'en' ? item.nameEn : item.nameHi }}
+          <span *ngIf="item.badge" class="link-badge">NEW</span>
+        </a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="language-switcher">
+          <button
+            type="button"
+            class="lang-button"
+            [class.active]="language === 'en'"
+            (click)="setLanguage('en')">
+            EN
+          </button>
+          <button
+            type="button"
+            class="lang-button"
+            [class.active]="language === 'hi'"
+            (click)="setLanguage('hi')">
+            हिंदी
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+</div>

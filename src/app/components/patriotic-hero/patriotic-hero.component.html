@@ -1,0 +1,74 @@
+<section id="hero" class="hero-section">
+  <div class="hero-ornament hero-circle-left"></div>
+  <div class="hero-ornament hero-circle-right"></div>
+
+  <div class="hero-container">
+    <div class="hero-copy">
+      <div class="hero-chip">
+        <span class="hero-chip-dot"></span>
+        <span *ngIf="language === 'en'">National Water Resources Platform</span>
+        <span *ngIf="language === 'hi'">राष्ट्रीय जल संसाधन मंच</span>
+      </div>
+      <h1 class="hero-heading">
+        {{ currentSlideTitle }}
+        <span>{{ currentSlideSubtitle }}</span>
+      </h1>
+      <p class="hero-text">{{ currentSlideCaption }}</p>
+
+      <div class="hero-actions">
+        <button class="hero-button hero-primary" (click)="scrollToSection('about')">
+          {{ language === 'en' ? 'Explore Maps' : 'मानचित्र देखें' }}
+        </button>
+        <button class="hero-button hero-secondary" (click)="downloadData()">
+          {{ language === 'en' ? 'Download Data' : 'डेटा डाउनलोड करें' }}
+        </button>
+      </div>
+
+      <div class="hero-stat-row">
+        <div class="hero-card hero-card-accent">
+          <div class="hero-card-value">150+</div>
+          <div class="hero-card-label">
+            <span *ngIf="language === 'en'">GIS Layers</span>
+            <span *ngIf="language === 'hi'">जीआईएस परतें</span>
+          </div>
+        </div>
+        <div class="hero-card hero-card-muted">
+          <div class="hero-card-value">28</div>
+          <div class="hero-card-label">
+            <span *ngIf="language === 'en'">States Covered</span>
+            <span *ngIf="language === 'hi'">राज्य एवं संघीय क्षेत्र</span>
+          </div>
+        </div>
+        <div class="hero-card hero-card-muted">
+          <div class="hero-card-value">24/7</div>
+          <div class="hero-card-label">
+            <span *ngIf="language === 'en'">Live Monitoring</span>
+            <span *ngIf="language === 'hi'">लाइव निगरानी</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-media">
+      <div class="hero-media-frame"></div>
+      <img [src]="currentSlideImage" alt="India WRIS" class="hero-media-image" />
+      <div class="hero-slider-dots">
+        <button
+          *ngFor="let slide of slides; let i = index"
+          class="hero-slider-dot"
+          [class.active]="i === currentSlide"
+          (click)="goToSlide(i)">
+        </button>
+      </div>
+      <div class="hero-media-card">
+        <div class="hero-media-card-icon">⦿</div>
+        <div>
+          <strong>{{ language === 'en' ? 'Real-time Data Access' : 'रीयल-टाइम डेटा पहुँच' }}</strong>
+          <span class="hero-media-card-small">
+            {{ language === 'en' ? 'Accurate water insights on demand.' : 'मांग पर सटीक जल अंतर्दृष्टि।' }}
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

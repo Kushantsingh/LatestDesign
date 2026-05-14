@@ -1,0 +1,47 @@
+<div class="app-shell">
+  <app-patriotic-navbar [language]="language" (languageChange)="setLanguage($event)"></app-patriotic-navbar>
+  <main class="page-content">
+    <app-patriotic-hero [language]="language"></app-patriotic-hero>
+    <app-content-section [language]="language"></app-content-section>
+    <footer id="footer" class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="footer-logo">WRIS</div>
+          <div>
+            <h3 *ngIf="language === 'en'">India Water Resources Information System</h3>
+            <h3 *ngIf="language === 'hi'">भारत जल संसाधन सूचना प्रणाली</h3>
+            <p *ngIf="language === 'en'">Building a modern water intelligence platform for sustainable planning.</p>
+            <p *ngIf="language === 'hi'">सतत योजना के लिए आधुनिक जल बुद्धिमत्ता मंच का निर्माण।</p>
+          </div>
+        </div>
+        <div class="footer-links-grid">
+          <div>
+            <h4 *ngIf="language === 'en'">Explore</h4>
+            <h4 *ngIf="language === 'hi'">एक्सप्लोर</h4>
+            <a href="#hero">{{ language === 'en' ? 'Home' : 'मुखपृष्ठ' }}</a>
+            <a href="#about">{{ language === 'en' ? 'About' : 'के बारे में' }}</a>
+            <a href="#footer">{{ language === 'en' ? 'Footer' : 'फ़ूटर' }}</a>
+          </div>
+          <div>
+            <h4 *ngIf="language === 'en'">Resources</h4>
+            <h4 *ngIf="language === 'hi'">संसाधन</h4>
+            <a href="#">{{ language === 'en' ? 'Reports' : 'रिपोर्ट' }}</a>
+            <a href="#">{{ language === 'en' ? 'Maps' : 'मानचित्र' }}</a>
+            <a href="#">{{ language === 'en' ? 'Data Services' : 'डेटा सेवाएं' }}</a>
+          </div>
+          <div>
+            <h4 *ngIf="language === 'en'">Connect</h4>
+            <h4 *ngIf="language === 'hi'">कनेक्ट</h4>
+            <a href="#">{{ language === 'en' ? 'Contact' : 'संपर्क' }}</a>
+            <a href="#">{{ language === 'en' ? 'Support' : 'समर्थन' }}</a>
+            <a href="#">{{ language === 'en' ? 'Policy' : 'नीति' }}</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>{{ language === 'en' ? '© 2026 India WRIS. All rights reserved.' : '© 2026 India WRIS. सर्वाधिकार सुरक्षित।' }}</span>
+        <span>{{ language === 'en' ? 'Designed for modern water resource decision making.' : 'आधुनिक जल संसाधन निर्णय के लिए डिज़ाइन किया गया।' }}</span>
+      </div>
+    </footer>
+  </main>
+</div>
