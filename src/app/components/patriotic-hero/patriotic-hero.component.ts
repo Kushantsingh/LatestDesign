@@ -30,7 +30,7 @@ export class PatrioticHeroComponent implements OnInit, OnDestroy {
       captionHi: 'भारत में जल संसाधन डेटा प्रदान करने वाला एक व्यापक GIS प्लेटफ़ॉर्म।'
     },
     {
-      image: 'https://images.unsplash.com/photo-1561484935-5d5b53f13ec6?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&w=1440&h=900&q=80',
+      image: 'https://source.unsplash.com/1440x900/?reservoir,basin,water',
       titleEn: 'Reservoir Basins',
       titleHi: 'जलाशय बेसिन',
       subtitleEn: 'Basin Intelligence',
@@ -39,7 +39,7 @@ export class PatrioticHeroComponent implements OnInit, OnDestroy {
       captionHi: 'सटीक स्थानिक विश्लेषण के साथ जलाशय बेसिन और जलग्रहण क्षेत्र स्वास्थ्य की निगरानी करें।'
     },
     {
-      image: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&w=1440&h=900&q=80',
+      image: 'https://source.unsplash.com/1440x900/?dam,water',
       titleEn: 'Water Projects',
       titleHi: 'जल संसाधन परियोजनाएँ',
       subtitleEn: 'Project Intelligence',
@@ -48,7 +48,7 @@ export class PatrioticHeroComponent implements OnInit, OnDestroy {
       captionHi: 'GIS-सक्षम डैशबोर्ड के माध्यम से जल संसाधन परियोजनाओं और अवसंरचना को देखें।'
     },
     {
-      image: 'https://images.unsplash.com/photo-1489757144705-3bfa6cf6bcc8?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&w=1440&h=900&q=80',
+      image: 'https://source.unsplash.com/1440x900/?groundwater,well',
       titleEn: 'Groundwater Insights',
       titleHi: 'भूजल अंतर्दृष्टि',
       subtitleEn: 'Subsurface Intelligence',
@@ -57,7 +57,7 @@ export class PatrioticHeroComponent implements OnInit, OnDestroy {
       captionHi: 'ऐक्विफर स्वास्थ्य और पुनर्भरण पैटर्न को उजागर करने वाले भूजल डेटा परतों तक पहुंचें।'
     },
     {
-      image: 'https://images.unsplash.com/photo-1508182316219-44a5c2c3a799?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&w=1440&h=900&q=80',
+      image: 'https://source.unsplash.com/1440x900/?rainfall,clouds',
       titleEn: 'Rainfall Trends',
       titleHi: 'वर्षा रुझान',
       subtitleEn: 'Climate Intelligence',
